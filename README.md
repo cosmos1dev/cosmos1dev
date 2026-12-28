@@ -20,18 +20,17 @@
 
 Hey, I'm **Adi** — online as **cosmos1dev**.
 
-I'm interested in software, Linux, hardware, and the little details that make tools feel great to use.
+I'm interested in software and the counterpart HARDWARE!!!!!, and cool things that won't go off my mind. I use ARCH btw
 
-Right now, I'm learning by building personal projects, experimenting with new ideas, and figuring things out one step at a time.
+Right now, I'm probably playing games or sleeping. Most of the time I like to mess around my computer and other cool tech.
 
 </td>
 <td width="42%" valign="top">
 
 ### ⌁ Current orbit
 
-- Exploring **Python**
+- Exploring and Learning **Python**
 - Using **Linux** daily
-- Experimenting with **ESP32**
 - Building small tools and projects
 
 </td>
@@ -46,7 +45,7 @@ Right now, I'm learning by building personal projects, experimenting with new id
 
 **[Switch2Pad](https://github.com/cosmos1dev/Switch2Pad)**
 
-A controller-bridge project exploring how to connect a DualShock 4 with Nintendo Switch hardware.
+This was my first project on github, it where you can connect your switch 2 joy-cons to your pc including the switch pro controller.
 
 <sub><img src="https://img.shields.io/badge/STATUS-experimenting-e58c78?style=flat-square&labelColor=11152d" /></sub>
 
@@ -55,7 +54,7 @@ A controller-bridge project exploring how to connect a DualShock 4 with Nintendo
 
 **TermTune**
 
-A Linux terminal music player, built with Python. The goal is simple: local music playback in a terminal-friendly experience.
+The Project that I'm to lazy to finish. Plays music in your terminal with a cool interface and Youtube and Spotify APIs to play music from ur playlists. WITHOUT ADS
 
 <sub><img src="https://img.shields.io/badge/STATUS-in%20development-a9b18c?style=flat-square&labelColor=11152d" /></sub>
 
