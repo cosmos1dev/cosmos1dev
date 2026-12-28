@@ -1,39 +1,89 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0b0d24&text=Cosmos&fontColor=e8eaff&fontSize=64&fontAlignY=45&desc=Building%20minimal%20systems%20from%20orbit.&descAlignY=68&descSize=15" width="100%" />
+<img src="assets/orbit-header.svg" width="100%" alt="Cosmos — orbital profile banner" />
 
-**@cosmos1dev** · Developer · Linux Enthusiast
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-cosmos1dev-171a32?style=flat&logo=github&logoColor=white)](https://github.com/cosmos1dev)
+<img src="https://img.shields.io/badge/BUILDING-in%20progress-e58c78?style=flat-square&labelColor=11152d" />
+<img src="https://img.shields.io/badge/BASED%20IN-Linux-9aa77d?style=flat-square&labelColor=11152d" />
+<img src="https://img.shields.io/badge/FOCUS-learning%20by%20building-c2b8ed?style=flat-square&labelColor=11152d" />
 
 </div>
 
 ---
 
-### ✦ About
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I'm Adi — interested in software development, Linux, hardware, and building things that solve problems.
+### ✦ About me
 
-Currently learning, experimenting, and working on personal projects.
+Hey, I'm **Adi** — online as **cosmos1dev**.
 
-### ⌘ Projects
+I'm interested in software, Linux, hardware, and the little details that make tools feel great to use.
 
-| Project | Description | Status |
-|:--|:--|:--|
-| [Switch2Pad](https://github.com/cosmos1dev/Switch2Pad) | Controller bridge experiments | In progress |
-| TermTune | A terminal-based music player for Linux | In development |
+Right now, I'm learning by building personal projects, experimenting with new ideas, and figuring things out one step at a time.
 
-### ⚙ Technologies
+</td>
+<td width="42%" valign="top">
 
-![Python](https://img.shields.io/badge/Python-171a32?style=flat&logo=python&logoColor=ffcfad)
-![Linux](https://img.shields.io/badge/Linux-171a32?style=flat&logo=linux&logoColor=ffcfad)
-![Git](https://img.shields.io/badge/Git-171a32?style=flat&logo=git&logoColor=ffcfad)
-![GitHub](https://img.shields.io/badge/GitHub-171a32?style=flat&logo=github&logoColor=ffcfad)
+### ⌁ Current orbit
+
+- Exploring **Python**
+- Using **Linux** daily
+- Experimenting with **ESP32**
+- Building small tools and projects
+
+</td>
+</tr>
+</table>
+
+## ⌘ Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Switch2Pad](https://github.com/cosmos1dev/Switch2Pad)**
+
+A controller-bridge project exploring how to connect a DualShock 4 with Nintendo Switch hardware.
+
+<sub><img src="https://img.shields.io/badge/STATUS-experimenting-e58c78?style=flat-square&labelColor=11152d" /></sub>
+
+</td>
+<td width="50%" valign="top">
+
+**TermTune**
+
+A Linux terminal music player, built with Python. The goal is simple: local music playback in a terminal-friendly experience.
+
+<sub><img src="https://img.shields.io/badge/STATUS-in%20development-a9b18c?style=flat-square&labelColor=11152d" /></sub>
+
+</td>
+</tr>
+</table>
+
+## ⚙ Tech & tools
+
+<div align="left">
+
+<img src="https://img.shields.io/badge/Python-171b33?style=for-the-badge&logo=python&logoColor=f0b09a" />
+<img src="https://img.shields.io/badge/Linux-171b33?style=for-the-badge&logo=linux&logoColor=a9b18c" />
+<img src="https://img.shields.io/badge/Git-171b33?style=for-the-badge&logo=git&logoColor=e58c78" />
+<img src="https://img.shields.io/badge/GitHub-171b33?style=for-the-badge&logo=github&logoColor=c2b8ed" />
+
+</div>
 
 ---
 
 <div align="center">
 
-*Exploring what's possible, one project at a time.*
+<sub>✧ &nbsp; EXPLORING WHAT'S POSSIBLE, ONE PROJECT AT A TIME &nbsp; ✧</sub>
+
+<br/><br/>
+
+<a href="https://github.com/cosmos1dev?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-11152d?style=for-the-badge&logo=github&logoColor=e58c78" />
+</a>
 
 </div>
