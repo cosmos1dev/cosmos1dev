@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="assets/orbit-header.svg" width="100%" alt="Cosmos — orbital profile banner" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/BUILDING-in%20progress-e58c78?style=flat-square&labelColor=11152d" />
-<img src="https://img.shields.io/badge/BASED%20IN-Linux-9aa77d?style=flat-square&labelColor=11152d" />
-<img src="https://img.shields.io/badge/FOCUS-learning%20by%20building-c2b8ed?style=flat-square&labelColor=11152d" />
+<img src="https://img.shields.io/badge/BUILDING-in%20progress-e58c78?style=flat-square&labelColor=11152d" alt="BUILDING: in progress" />
+<img src="https://img.shields.io/badge/BASED%20IN-Linux-9aa77d?style=flat-square&labelColor=11152d" alt="BASED IN: Linux" />
+<img src="https://img.shields.io/badge/FOCUS-learning%20by%20building-c2b8ed?style=flat-square&labelColor=11152d" alt="FOCUS: learning by building" />
 
 </div>
 
@@ -43,21 +39,20 @@ Right now, I'm probably playing games or sleeping. Most of the time I like to me
 <tr>
 <td width="50%" valign="top">
 
-**[Switch2Pad](https://github.com/cosmos1dev/Switch2Pad)**
+### [Switch2Pad](https://github.com/cosmos1dev/Switch2Pad)
 
 This was my first project on github, it where you can connect your switch 2 joy-cons to your pc including the switch pro controller.
 
-
-<sub><img src="https://img.shields.io/badge/STATUS-experimenting-e58c78?style=flat-square&labelColor=11152d" /></sub>
+<sub><img src="https://img.shields.io/badge/STATUS-experimenting-e58c78?style=flat-square&labelColor=11152d" alt="STATUS: experimenting" /></sub>
 
 </td>
 <td width="50%" valign="top">
 
-**TermTune**
+### TermTune
 
 The Project that I'm to lazy to finish. Plays music in your terminal with a cool interface and Youtube and Spotify APIs to play music from ur playlists. WITHOUT ADS
 
-<sub><img src="https://img.shields.io/badge/STATUS-in%20development-a9b18c?style=flat-square&labelColor=11152d" /></sub>
+<sub><img src="https://img.shields.io/badge/STATUS-in%20development-a9b18c?style=flat-square&labelColor=11152d" alt="STATUS: in development" /></sub>
 
 </td>
 </tr>
@@ -65,12 +60,12 @@ The Project that I'm to lazy to finish. Plays music in your terminal with a cool
 
 ## ⚙ Tech & tools
 
-<div align="left">
+<div align="center">
 
-<img src="https://img.shields.io/badge/Python-171b33?style=for-the-badge&logo=python&logoColor=f0b09a" />
-<img src="https://img.shields.io/badge/Linux-171b33?style=for-the-badge&logo=linux&logoColor=a9b18c" />
-<img src="https://img.shields.io/badge/Git-171b33?style=for-the-badge&logo=git&logoColor=e58c78" />
-<img src="https://img.shields.io/badge/GitHub-171b33?style=for-the-badge&logo=github&logoColor=c2b8ed" />
+<img src="https://img.shields.io/badge/Python-171b33?style=for-the-badge&logo=python&logoColor=f0b09a" alt="Python" />
+<img src="https://img.shields.io/badge/Linux-171b33?style=for-the-badge&logo=linux&logoColor=a9b18c" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-171b33?style=for-the-badge&logo=git&logoColor=e58c78" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-171b33?style=for-the-badge&logo=github&logoColor=c2b8ed" alt="GitHub" />
 
 </div>
 
@@ -83,7 +78,7 @@ The Project that I'm to lazy to finish. Plays music in your terminal with a cool
 <br/><br/>
 
 <a href="https://github.com/cosmos1dev?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-11152d?style=for-the-badge&logo=github&logoColor=e58c78" />
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-11152d?style=for-the-badge&logo=github&logoColor=e58c78" alt="EXPLORE ALL REPOSITORIES" />
 </a>
 
 </div>
